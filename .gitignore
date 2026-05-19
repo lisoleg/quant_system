@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试/输出文件（不提交）
+*.png
+*.html
+*.txt
+*.log
+err*.txt
+out*.txt
+output.txt
+nul
+error.txt
+bt_*.txt
+demo_output.txt
+
+# 回测结果
+backtest_report.txt
+composite_trading_report.html
+backtest_chart.png
+
+# Node (wechat-live-stream 等)
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
